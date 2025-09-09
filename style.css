@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+#letters-container {
+    margin-top: 20px;
+}
+
+.letter {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.letter.disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+#answer-container {
+    font-size: 24px;
+    letter-spacing: 5px;
+}
+
+#lifes-container {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+}
